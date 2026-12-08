@@ -14,7 +14,7 @@ export const services = {
         'Server-side rendering, caching and Core Web Vitals work',
         'Embeddable widgets and micro-frontends',
       ],
-      stack: ['React', 'Vue', 'TypeScript', 'Tailwind', 'Webpack/Vite'],
+      stack: ['Next.js', 'React', 'Vue', 'TypeScript', 'Tailwind', 'Webpack/Vite'],
     },
     {
       id: 'fullstack',
@@ -36,11 +36,11 @@ export const services = {
         'LLM features that ship — tool and function calling, MCP servers and clients, and agent state ' +
         'that survives a multi-step conversation instead of falling apart on turn three.',
       bullets: [
-        'OpenAI, Anthropic Claude and Google Gemini in production',
+        'OpenAI, Anthropic Claude and Google Gemini in production, orchestrated with LiteLLM',
         'Model Context Protocol servers and clients',
         'Tool/function calling, agent memory and state management',
       ],
-      stack: ['GPT', 'Claude', 'Gemini', 'MCP', 'FAL AI'],
+      stack: ['LiteLLM', 'GPT', 'Claude', 'Gemini', 'MCP', 'FAL AI'],
     },
   ],
 

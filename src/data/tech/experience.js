@@ -1,16 +1,18 @@
 export const experience = [
   {
     id: 'programming-fynd',
+    type: 'Full-time',
     role: 'Software Engineer',
     company: 'Programming.com',
     client: 'Client: Fynd',
-    period: 'Jun 2024 — Present',
+    period: 'Jun 2024 — Sep 2026',
     summary:
-      'Building storefront infrastructure and AI tooling for Fynd’s commerce platform — a white-label ' +
+      'Built storefront infrastructure and AI tooling for Fynd’s commerce platform — a white-label ' +
       'storefront builder powering 100+ retail brands.',
     highlights: [
-      'React SSR pipeline with worker-thread parallelism and multi-layer caching',
-      'Multi-LLM storefront designer (GPT, Claude, Gemini) with tool calling and MCP',
+      'SSR rendering pipeline with worker-thread parallelism and multi-layer caching (sub-100ms, 99.99% uptime)',
+      'Multi-LLM storefront designer (GPT, Claude, Gemini) with tool and function calling',
+      'GraphQL middleware with AST-level query merging for 40+ partner integrations',
       'Embeddable editor shipped as a CDN-published web component',
       'Theme SDK and build tooling enabling third-party developers to ship custom themes',
     ],
@@ -18,9 +20,10 @@ export const experience = [
   },
   {
     id: 'dassault',
+    type: 'Full-time',
     role: 'Software Engineer',
     company: 'Dassault Systèmes',
-    period: 'Dec 2021 — Jun 2024',
+    period: 'Nov 2021 — Jun 2024',
     summary:
       'UI engineering specialist for enterprise sales products — responsive, cross-platform interfaces ' +
       'delivered on Agile/Scrum cycles.',
@@ -33,11 +36,13 @@ export const experience = [
     stack: ['Vue.js', 'React', 'JavaScript', 'SASS', 'AG-Grid', 'Highcharts'],
   },
   {
-    id: 'kelly',
+    id: 'uber',
+    type: 'Contract',
     role: 'Consultant',
-    company: 'Kelly Services India',
-    period: 'Nov 2019 — Apr 2020',
-    summary: 'Support and operations for Uber.',
+    company: 'Uber India Systems',
+    client: 'Via Persol India and TeamLease Services',
+    period: 'Nov 2019 — May 2020',
+    summary: 'Support and operations for Uber as a contractor.',
     highlights: [],
     stack: [],
   },

@@ -29,6 +29,11 @@ export default function Experience() {
             <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
               <h3 className="text-lg font-semibold text-ink">
                 {job.role} · <span className="text-accent">{job.company}</span>
+                {job.type && (
+                  <span className="ml-2.5 inline-block rounded-full border border-accent/40 bg-accent/10 px-2.5 py-0.5 align-middle font-mono text-[11px] font-normal text-accent">
+                    {job.type}
+                  </span>
+                )}
               </h3>
               <p className="font-mono text-xs text-ink-faint">{job.period}</p>
             </div>
