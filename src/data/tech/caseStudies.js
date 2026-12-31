@@ -86,22 +86,4 @@ export const caseStudies = [
       },
     ],
   },
-
-  {
-    id: 'callerai',
-    title: 'CallerAi',
-    org: 'Personal project',
-    period: '2024',
-    tags: ['React', 'Redux', 'Tailwind'],
-    problem:
-      'Wanted a hands-on build of a voice agent that could handle both inbound and outbound calls.',
-    approach:
-      'A React and Redux front end for an AI assistant that places and receives calls, with call state ' +
-      'and transcript handling in the UI.',
-    impact: ['Live demo and full source available'],
-    links: [
-      { label: 'Live demo', href: 'https://shahid378.github.io/callerai/' },
-      { label: 'Source', href: 'https://github.com/shahid378/callerai' },
-    ],
-  },
 ]
